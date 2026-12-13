@@ -1,12 +1,17 @@
+module
+
+public import Mathlib
+public import OAI.NumberTheory.Vojta.Unbounded.LinearForms.Bounds
+public import OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.Ramification
+public import OAI.NumberTheory.Transcendence.Arith.Place.Product
+public import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int
+public import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations
+public import OAI.NumberTheory.ABC.HeightBounds
+
 /- FC 80b5e12, ErdosProblems/145 and Data/Nat/Squarefree. Apache-2.0.
    Copyright 2025 The Formal Conjectures Authors. Adapted definitions. -/
-import Mathlib
-import OAI.NumberTheory.Vojta.Unbounded.LinearForms.Bounds
-import OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.Ramification
-import OAI.NumberTheory.Transcendence.Arith.Place.Product
-import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int
-import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations
-import OAI.NumberTheory.ABC.HeightBounds
+
+@[expose] public section
 
 /-!
 # Proof of the theorem of `Challenge.lean`

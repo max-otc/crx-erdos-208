@@ -1,6 +1,11 @@
+module
+
+public import Mathlib
+
 /- formal-conjectures (commit 599cfdf), FormalConjectures/ErdosProblems/208.lean, part (i).
    Copyright 2025 The Formal Conjectures Authors. Apache-2.0. -/
-import Mathlib
+
+@[expose] public section
 
 open Filter Real
 

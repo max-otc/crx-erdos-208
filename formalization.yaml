@@ -18,7 +18,7 @@ sources:
       - "A. Granville"
     type: "article"
     id: "Internat. Math. Res. Notices 1998, no. 19, 991-1009"
-    relationship: "background"
+    relationship: "adapts"
     note: "Theorem 3: under the abc conjecture, every interval (x, x + x^ε] contains a squarefree number for large x. The Lean argument follows this route."
   - title: "Erdős Problem 208"
     authors:
