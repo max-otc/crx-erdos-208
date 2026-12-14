@@ -27,6 +27,11 @@ sources:
     id: "https://www.erdosproblems.com/208"
     relationship: "background"
     note: "Source of the problem."
+  - title: "Subpower gaps between consecutive squarefree integers"
+    type: "note"
+    id: "https://github.com/peilinliu66-dev/number-theory-notes/blob/d52aa9784c68d714f0ca12767ef20f835cdc7aac/Erdos-208-part-i.md"
+    relationship: "independently-proves"
+    note: "GitHub user peilinliu66-dev, number-theory-notes commit d52aa97 (12 December 2026): a written proof of part (i) of Erdős Problem 208 from OpenAI's abc theorem, public before this Lean proof. Not used here."
 related_formalizations:
   - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean"
     relationship: "builds-on"
