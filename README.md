@@ -11,7 +11,7 @@ Lean-checked proof of part (i) of Erdős Problem #208 (formal-conjectures `Erdos
 
 **Axioms.** `Erdos208.erdos_208.parts.i` depends on propext, Classical.choice and Quot.sound.
 
-**Credit.** Granville (1998) proved the gap bound under the abc conjecture; the route through squares with large prime factors is his. The joint radical bound is OpenAI's openai/math result. The Lean here connects it to the formal-conjectures statement. An earlier written proof, public before this Lean proof: peilinliu66-dev, *Subpower gaps between consecutive squarefree integers* ([number-theory-notes `d52aa97`](https://github.com/peilinliu66-dev/number-theory-notes/blob/d52aa9784c68d714f0ca12767ef20f835cdc7aac/Erdos-208-part-i.md), 12 December 2026); not used here.
+**Credit.** Granville (1998) proved the gap bound under the abc conjecture; the route through squares with large prime factors is his. The joint radical bound is OpenAI's openai/math result. The Lean here connects it to the formal-conjectures statement.
 
 **Build.** Lean v4.35.0-rc2, Mathlib `065356127b1d`: `lake exe cache get && lake build`. The 646 files under `OAI/` are the import closure of the six `OAI` modules that `Solution.lean` imports, from openai/math. `OAI/PATCHES.md` lists four changes for Mathlib renames; `OAI/SHA256SUMS` lists the files.
 
